@@ -1,7 +1,8 @@
 print("Hello, World!")
 print("Welcome to Aadhi's world!")
 print("This is a simple Python script.")
-#make a simple function to add two numbersdef add_numbers(a, b):
+#make a simple function to add two numbers
+def add_numbers(a, b):
     a= 12
     b= 15
     return a + b
